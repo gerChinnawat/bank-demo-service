@@ -1,0 +1,26 @@
+{
+  "name": "bank-demo-service",
+  "version": "1.0.0",
+  "description": "bank-demo-service",
+  "keywords": [
+    "bank-demon-service"
+  ],
+  "homepage": "https://github.com/gerChinnawat/bank-demo-service#readme",
+  "bugs": {
+    "url": "https://github.com/gerChinnawat/bank-demo-service/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gerChinnawat/bank-demo-service.git"
+  },
+  "license": "ISC",
+  "author": "chinnawat paksupho",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
